@@ -1,0 +1,578 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color:black;
+  color: white;
+  font-family: 'Manrope', Arial, sans-serif;
+  border:1px solid rgb(100, 100, 100);
+}
+
+/* NAVBAR */
+.navbar{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.left{
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  align-items: center;
+}
+
+.left i{
+  margin-right: 5px;
+}
+
+.logo{
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.right{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+.right button{
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-family: 'Manrope', sans-serif;
+}
+
+/* HERO */
+.hero{
+  text-align: center;
+  padding: 60px 20px 30px;
+  background-color: black;
+  position: relative;
+  z-index:2;
+}
+
+.hero h1{
+  font-size: 65px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.pill{
+  width: 120px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50px;
+  vertical-align: middle;
+}
+
+.white-btn{
+  background: white;
+  color: black;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 30px;
+  margin-top: 30px;
+  font-weight: 700;
+  font-family: 'Manrope', sans-serif;
+  cursor: pointer;
+}
+
+/* 3 LOGO WALI 1 HI PIC - Yahan fix hai */
+.humans{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+.humans-pic{
+  width: 130px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50px;
+  border: 2px solid white;
+  background-color: white;
+}
+
+.humans span{
+  font-size: 14px;
+  color:white;
+}
+
+.humans span i{
+  color: gold;
+}
+
+/* PATTI */
+.categories{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  margin-top: 60px;
+  padding: 20px 0;
+  border-top: 1px solid rgb(54, 54, 54);
+  font-size: 13px;
+  color: white;
+}
+
+.categories i{
+  margin-right: 6px;
+}
+.myBox{
+  background-image: url('house.jpg');
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+  width: 100%;
+  height: 90vh;
+  position: sticky;
+  top:0;
+  z-index: 1;
+}
+.about-box{
+  background-color:black;
+  color: white;
+  padding: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.ooper-line{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.chota-text{
+  color: coral;
+}
+
+.pic1{
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.neeche-line{
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.pic2{
+  width: 320px;
+  height: 380px;
+  object-fit: cover;
+}
+
+.beech-wala{
+  width: 400px;
+}
+
+.about-btn{
+  background-color: coral;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+}
+
+.saal-box{
+  border: 1px solid grey;
+  padding: 20px;
+  text-align: center;
+  height: 200px;
+}
+
+.saal-box p{
+  color: coral;
+  font-size: 12px;
+}
+
+.saal-box h1{
+  color: coral;
+  font-size: 80px;
+}
+.my-box{
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 100vh;
+}
+
+.my-box img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* TEESRA SECTION - CASE STUDIES */
+
+.cases{
+  background-color:black;
+  color: white;
+  padding: 40px 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.cases-top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cases h2{
+  font-size: 40px;
+  line-height: 1.1;
+}
+
+.orange-btn{
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cases-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.case-info{
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid white;
+  padding: 10px 0;
+  font-size: 13px;
+}
+
+.case-card img{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+/* CHOTHA SECTION - NUMBERS */
+
+.numbers{
+  background-color:black;
+  color: white;
+  padding: 50px 30px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.num-grid{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.num-box h3{
+  font-size: 55px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.num-box p{
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+.num-text{
+  font-size: 20px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 40px auto 0 auto;
+}
+/* CHALTA HUA TEXT */
+
+.chalta-text{
+  background-color:black;
+  color: transparent;
+  padding: 20px 0;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+  white-space: nowrap;
+}
+
+.marquee span{
+  display: inline-block;
+  font-size: 70px;
+  font-weight: bold;
+  color: white;
+  animation: chalo 10s linear infinite;
+}
+
+@keyframes chalo{
+  from{ transform: translateX(0); }
+  to{ transform: translateX(-50%); }
+}
+
+/* 1 WALA GOL */
+
+.gol-badge{
+  position: absolute;
+  top: 0;
+  right: 30px;
+  width: 90px;
+  height: 90px;
+  background-color: white;
+  color: orangered;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  font-weight: bold;
+  border: 5px solid orangered;
+  z-index: 3;
+}
+/* PROJECT PROCESS - IMG TAG WALA */
+
+.process{
+  position: relative;
+  overflow: hidden;
+  color: white;
+  padding: 50px 30px;
+  display: flex;
+  gap: 30px;
+  z-index: 2;
+}
+
+/* YE PIC KO PEECHY BITHAYEGA */
+.process-pic{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.process-left{
+  width: 35%;
+}
+
+.process-left h2{
+  font-size: 38px;
+  line-height: 1.1;
+}
+
+.process-right{
+  width: 65%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.p-box{
+  border: 1px solid rgba(255,255,255,0.5);
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+}
+
+.p-box span{
+  float: right;
+  font-size: 13px;
+}
+
+.p-box h4{
+  margin: 10px 0 5px 0;
+}
+/* AWARDS SECTION */
+
+.awards{
+  background-color:black;
+  color: white;
+  padding: 50px 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.awards-chota{
+  color: orangered;
+  font-style: italic;
+  margin: 0;
+}
+
+.awards h2{
+  font-size: 35px;
+  margin: 5px 0 30px 0;
+}
+
+.award-row{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+}
+
+/* JAB MOUSE LEKE JAOGE TO ORANGE HO JAYEGA - VIDEO JAISA */
+.award-row:hover{
+  background-color: orangered;
+  color: white;
+}
+/* RECENT BLOG POSTS */
+
+.blogs{
+  background-color:black;
+  color: white;
+  padding: 50px 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.blogs-top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blogs-chota{
+  color: orangered;
+  font-style: italic;
+  margin: 0;
+}
+
+.blogs h2{
+  font-size: 35px;
+  margin: 5px 0;
+}
+
+.blog-grid{
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.blog-card{
+  width: 25%;
+  position: relative;
+}
+
+.blog-card img{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.tag{
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: white;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.blog-card h4{
+  margin: 10px 0 5px 0;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.blog-card p{
+  font-size: 12px;
+  color:whitesmoke;
+  margin: 0;
+}
+/* LAST SECTION - FOOTER */
+
+.footer{
+  background-color:black;
+  color: white;
+  padding: 50px 30px 20px 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.footer-top{
+  display: flex;
+  gap: 40px;
+}
+
+.footer-left{
+  width: 35%;
+}
+
+.footer-left h2{
+  font-size: 35px;
+  margin: 0;
+}
+
+.footer-left p{
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.subscribe{
+  display: flex;
+  margin-top: 20px;
+}
+
+.subscribe input{
+  padding: 12px;
+  border: none;
+  width: 60%;
+  background:black;
+  color: white;
+}
+
+.subscribe button{
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 12px 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-col{
+  width: 20%;
+}
+
+.footer-col h4{
+  margin-bottom: 20px;
+}
+
+.footer-col p{
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.footer-bottom{
+  border-top: 1px solid rgba(255,255,255,0.3);
+  margin-top: 40px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
